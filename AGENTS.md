@@ -35,7 +35,7 @@ Run `npm run pack` before `npm run pack:desktop`. Run `npm test` before each com
 - `walkie-desktop`: the plugin zip for Cowork in the desktop app. An upload to claude.ai also syncs into Claude Code as `walkie-desktop@synced`.
 - `walkie-mcp-<version>.mcpb`: the desktop extension for chat on macOS and Windows.
 
-`dist/` and `build/` are in `.gitignore`. The packages are not on a GitHub release yet.
+`dist/` and `build/` are in `.gitignore`. The packages are attached to each GitHub release, for example `v0.2.0`. For a new release, run `npm test`, `npm run pack`, `npm run smoke` and `npm run pack:desktop`. Then attach the `.mcpb` file and the two zips to the release.
 
 ## Rules
 
